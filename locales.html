@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Encontrá las sucursales de Burger Delicious más cercanas a vos. Locales en Palermo, Belgrano y San Telmo.">
+
+    <link rel="stylesheet" href="./css/locales.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+
+    <title>Burger Delicious - Nuestros Locales</title>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <nav id="navegacion_vacia"></nav>
+
+    <nav id="navegacion">
+        <a href="index.html">
+            <img src="./img/burger.png" alt="Logo Burger Delicious" id="logo_nav">
+        </a>
+
+        <ul>
+            <li><a href="nuestras_hamburguesas.html">NUESTRAS HAMBURGUESAS</a></li>
+            <li><a href="tutoriales.html">TUTORIALES</a></li>
+            <li><a href="locales.html" class="nav_activo">LOCALES</a></li>
+            <li><a href="menu.html">NUESTRO MENÚ</a></li>
+            <li><a href="trabaja-en-tdc.html">TRABAJÁ CON NOSOTROS</a></li>
+            <li><a href="franquicias.html">FRANQUICIAS</a></li>
+            <li><a href="contacto.html">CONTACTO</a></li>
+        </ul>
+    </nav>
+
+    <!-- BANNER LOCALES -->
+    <header id="hero_locales">
+        <div id="contenido_hero_locales">
+            <h1>NUESTROS LOCALES</h1>
+            <p>Encontrá la sucursal de Burger Delicious más cercana a vos y viví la experiencia en persona.</p>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="contenido_locales">
+
+        <!-- INTRO -->
+        <section class="seccion_locales">
+            <div class="titulo_seccion_locales">
+                <h2>DÓNDE ENCONTRARNOS</h2>
+                <div class="linea_titulo_locales"></div>
+                <p class="subtitulo_locales">Tenemos 3 sucursales en Buenos Aires listas para recibirte con el mejor sabor.</p>
+            </div>
+        </section>
+
+        <!-- GRILLA DE LOCALES -->
+        <section class="seccion_locales" id="grilla_locales_section">
+            <div class="grilla_locales">
+
+                <!-- Local 1: Palermo -->
+                <div class="tarjeta_local">
+                    <div class="tarjeta_local_header" id="header_palermo">
+                        <div class="overlay_local">
+                            <span class="badge_local">Abierto</span>
+                            <h3 class="nombre_local">PALERMO</h3>
+                        </div>
+                    </div>
+                    <div class="tarjeta_local_body">
+                        <div class="info_local_item">
+                            <span class="icono_info">📍</span>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Av. Santa Fe 3456, Palermo, CABA</p>
+                            </div>
+                        </div>
+                        <div class="info_local_item">
+                            <span class="icono_info">🕐</span>
+                            <div>
+                                <strong>Horario</strong>
+                                <p>Lun–Vie: 12:00 – 01:00 hs<br>Sáb–Dom: 12:00 – 02:00 hs</p>
+                            </div>
+                        </div>
+                        <div class="info_local_item">
+                            <span class="icono_info">📞</span>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <p>(011) 4833-2200</p>
+                            </div>
+                        </div>
+                        <div class="info_local_item">
+                            <span class="icono_info">🚇</span>
+                            <div>
+                                <strong>Cómo llegar</strong>
+                                <p>Subte Línea D – Estación Palermo</p>
+                            </div>
+                        </div>
+                        <a href="https://maps.google.com/?q=Av.+Santa+Fe+3456+Palermo+Buenos+Aires" target="_blank" class="btn_mapa">Ver en Google Maps</a>
+                    </div>
+                </div>
+
+                <!-- Local 2: Belgrano -->
+                <div class="tarjeta_local">
+                    <div class="tarjeta_local_header" id="header_belgrano">
+                        <div class="overlay_local">
+                            <span class="badge_local badge_destacado">Local Principal</span>
+                            <h3 class="nombre_local">BELGRANO</h3>
+                        </div>
+                    </div>
+                    <div class="tarjeta_local_body">
+                        <div class="info_local_item">
+                            <span class="icono_info">📍</span>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Av. Cabildo 1280, Belgrano, CABA</p>
+                            </div>
+                        </div>
+                        <div class="info_local_item">
+                            <span class="icono_info">🕐</span>
+                            <div>
+                                <strong>Horario</strong>
+                                <p>Lun–Vie: 11:30 – 01:00 hs<br>Sáb–Dom: 11:30 – 02:00 hs</p>
+                            </div>
+                        </div>
+                        <div class="info_local_item">
+                            <span class="icono_info">📞</span>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <p>(011) 4786-4100</p>
+                            </div>
+                        </div>
+                        <div class="info_local_item">
+                            <span class="icono_info">🚇</span>
+                            <div>
+                                <strong>Cómo llegar</strong>
+                                <p>Subte Línea D – Estación Congreso de Tucumán</p>
+                            </div>
+                        </div>
+                        <a href="https://maps.google.com/?q=Av.+Cabildo+1280+Belgrano+Buenos+Aires" target="_blank" class="btn_mapa">Ver en Google Maps</a>
+                    </div>
+                </div>
+
+                <!-- Local 3: San Telmo -->
+                <div class="tarjeta_local">
+                    <div class="tarjeta_local_header" id="header_santelmo">
+                        <div class="overlay_local">
+                            <span class="badge_local">Abierto</span>
+                            <h3 class="nombre_local">SAN TELMO</h3>
+                        </div>
+                    </div>
+                    <div class="tarjeta_local_body">
+                        <div class="info_local_item">
+                            <span class="icono_info">📍</span>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Defensa 890, San Telmo, CABA</p>
+                            </div>
+                        </div>
+                        <div class="info_local_item">
+                            <span class="icono_info">🕐</span>
+                            <div>
+                                <strong>Horario</strong>
+                                <p>Lun–Vie: 12:00 – 00:30 hs<br>Sáb–Dom: 12:00 – 02:00 hs</p>
+                            </div>
+                        </div>
+                        <div class="info_local_item">
+                            <span class="icono_info">📞</span>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <p>(011) 4362-7800</p>
+                            </div>
+                        </div>
+                        <div class="info_local_item">
+                            <span class="icono_info">🚇</span>
+                            <div>
+                                <strong>Cómo llegar</strong>
+                                <p>Subte Línea C – Estación Independencia</p>
+                            </div>
+                        </div>
+                        <a href="https://maps.google.com/?q=Defensa+890+San+Telmo+Buenos+Aires" target="_blank" class="btn_mapa">Ver en Google Maps</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN INFORMACIÓN ADICIONAL -->
+        <section class="seccion_locales" id="info_adicional">
+            <div class="bloque_info_adicional">
+                <div class="item_adicional">
+                    <span class="icono_adicional">🅿️</span>
+                    <h4>Estacionamiento</h4>
+                    <p>Todos nuestros locales cuentan con playas de estacionamiento cercanas o en convenio.</p>
+                </div>
+                <div class="item_adicional">
+                    <span class="icono_adicional">♿</span>
+                    <h4>Accesibilidad</h4>
+                    <p>Nuestros locales están adaptados para personas con movilidad reducida.</p>
+                </div>
+                <div class="item_adicional">
+                    <span class="icono_adicional">🐾</span>
+                    <h4>Pet Friendly</h4>
+                    <p>En Palermo y San Telmo contamos con sector al aire libre para que vengas con tu mascota.</p>
+                </div>
+                <div class="item_adicional">
+                    <span class="icono_adicional">📶</span>
+                    <h4>Wi-Fi Gratis</h4>
+                    <p>Todos los locales tienen Wi-Fi de alta velocidad disponible para clientes.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="footer">
+        <div id="contenido_footer">
+            <div id="footer_logo">
+                <img src="./img/burger.png" alt="Logo Burger Delicious" id="logo_footer">
+            </div>
+
+            <div id="footer_contenidos">
+                <h3>CONTENIDOS</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nuestras_hamburguesas.html">Nuestras hamburguesas</a></li>
+                    <li><a href="locales.html">Locales</a></li>
+                    <li><a href="menu.html">Nuestro menú</a></li>
+                </ul>
+            </div>
+
+            <div id="footer_ayuda">
+                <h3>NECESITÁS AYUDA</h3>
+                <ul>
+                    <li><a href="tutoriales.html">Tutoriales</a></li>
+                    <li><a href="trabaja-en-tdc.html">Trabajá con nosotros</a></li>
+                    <li><a href="franquicias.html">Franquicias</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div id="footer_suscripcion">
+                <h3>¡SUSCRIBITE PARA RECIBIR DESCUENTOS Y NOVEDADES EXCLUSIVAS!</h3>
+                <form id="formulario_suscripcion">
+                    <input type="text" placeholder="Tu nombre" class="input_suscripcion">
+                    <input type="email" placeholder="Tu email" class="input_suscripcion">
+
+                    <label id="check_suscripcion">
+                        <input type="checkbox">
+                        Sí, quiero recibir descuentos y novedades.
+                    </label>
+
+                    <button type="submit" id="btn_suscripcion">SUSCRIBIRME</button>
+                </form>
+
+                <h3 id="titulo_conectate">CONECTATE CON NOSOTROS</h3>
+                <ul id="footer_redes">
+                    <li><a href="https://www.facebook.com"><img src="./img/facebook.png" alt="Facebook"></a></li>
+                    <li><a href="https://www.instagram.com"><img src="./img/instagram.png" alt="Instagram"></a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="copyright">
+            <p>&copy; Copyright 2026 Burger Delicious. Todos los derechos reservados.</p>
+            <p>Todos los logos, productos, marcas y nombres aquí utilizados son propiedad de sus respectivos dueños.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
